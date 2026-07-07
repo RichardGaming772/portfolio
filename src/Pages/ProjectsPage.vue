@@ -31,6 +31,28 @@ export default {
                 </div>
                 <div class="projectBlockBody">
                     <div class="row">
+                        <div class="projectName">BudgeIt - </div>
+                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project"></LangDiv>
+                    </div>
+                    <LangDiv divClassString="projectDesc"
+                        :frTxt="articles[0].fr"
+                        :engTxt="articles[0].eng"></LangDiv>
+                    <div class="projectTechnos">
+                        <img src="../assets/imgs/Technologies/nuxtjs.svg" height="50px">
+                        <img src="../assets/imgs/Technologies/nestjs.svg" height="50px">
+                        <img src="../assets/imgs/Technologies/postgres.webp" height="50px">
+                    </div>
+                </div>
+            </div>
+            <div class="projectBlock">
+                <div class="imageBox">
+                    <div class="projectImages longImages">
+                        <img src="../assets/imgs/Projects/Puzzle/MainPage.webp" class="firstImage projImg">
+                        <img src="../assets/imgs/Projects/Puzzle/VisPage.webp" class="secondImage projImg">
+                    </div>
+                </div>
+                <div class="projectBlockBody">
+                    <div class="row">
                         <div class="projectName">A Puzzle A Day - </div>
                         <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project"></LangDiv>
                     </div>
