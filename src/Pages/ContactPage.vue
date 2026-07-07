@@ -50,6 +50,9 @@ export default {
                 <a href="https://github.com/RichardGaming772">
                     <i class="fa-brands fa-github"></i>
                 </a>
+                <a href="https://codeberg.org/RichardGaming772">
+                    <i class="fa-brands fa-codeberg"></i>
+                </a>
             </div>
             <a v-if="lang == 'fr'" href="/CV/French.pdf" class="downloadButton" download="KVELLA_Killian_CV_FR.pdf"><LangDiv frTxt="Télécharger mon CV" engTxt="Download my CV">
             </LangDiv><i class="fa-solid fa-download"></i></a>
