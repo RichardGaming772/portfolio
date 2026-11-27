@@ -1,16 +1,10 @@
-<script>
+<script setup>
 import LangDiv from '@/components/LangDiv.vue';
 import TopNav from '@/components/TopNav.vue';
 import LangSelector from '@/components/LangSelector.vue';
 import pageData from '../assets/data/text.json'
-export default {
-    components: { LangSelector, LangDiv, TopNav },
-    data() {
-        return {
-            articles: pageData,
-        };
-    },
-}
+const articles = pageData;
+
 </script>
 
 <template>
@@ -22,6 +16,7 @@ export default {
             <header>
                 <LangDiv divClassString="h1" frTxt="Projets" engTxt="Projects"></LangDiv>
             </header>
+            {{ $t("title") }}
             <div class="projectBlock">
                 <div class="imageBox">
                     <div class="projectImages longImages">
@@ -32,11 +27,10 @@ export default {
                 <div class="projectBlockBody">
                     <div class="row">
                         <div class="projectName">BudgeIt - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project"></LangDiv>
+                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project">
+                        </LangDiv>
                     </div>
-                    <LangDiv divClassString="projectDesc"
-                        :frTxt="articles[0].fr"
-                        :engTxt="articles[0].eng"></LangDiv>
+                    <LangDiv divClassString="projectDesc" :frTxt="articles[0].fr" :engTxt="articles[0].eng"></LangDiv>
                     <div class="projectTechnos">
                         <img src="../assets/imgs/Technologies/nuxtjs.svg" height="50px">
                         <img src="../assets/imgs/Technologies/nestjs.svg" height="50px">
@@ -54,11 +48,10 @@ export default {
                 <div class="projectBlockBody">
                     <div class="row">
                         <div class="projectName">A Puzzle A Day - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project"></LangDiv>
+                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project">
+                        </LangDiv>
                     </div>
-                    <LangDiv divClassString="projectDesc"
-                        :frTxt="articles[0].fr"
-                        :engTxt="articles[0].eng"></LangDiv>
+                    <LangDiv divClassString="projectDesc" :frTxt="articles[0].fr" :engTxt="articles[0].eng"></LangDiv>
                     <div class="projectTechnos">
                         <img src="../assets/imgs/Technologies/node.webp" height="50px">
                         <img src="../assets/imgs/Technologies/sqlite.webp" height="50px">
@@ -75,11 +68,10 @@ export default {
                 <div class="projectBlockBody">
                     <div class="row">
                         <div class="projectName">Grimouc Manager - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project"></LangDiv>
+                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project">
+                        </LangDiv>
                     </div>
-                    <LangDiv divClassString="projectDesc"
-                        :frTxt="articles[1].fr"
-                        :engTxt="articles[1].eng"></LangDiv>
+                    <LangDiv divClassString="projectDesc" :frTxt="articles[1].fr" :engTxt="articles[1].eng"></LangDiv>
                     <div class="projectTechnos">
                         <img src="../assets/imgs/Technologies/node.webp" height="50px">
                         <img src="../assets/imgs/Technologies/flutter.webp" height="50px">
@@ -100,9 +92,7 @@ export default {
                         <LangDiv divClassString="projDetails" frTxt="Projet Universitaire" engTxt="University Project">
                         </LangDiv>
                     </div>
-                    <LangDiv divClassString="projectDesc"
-                        :frTxt="articles[2].fr"
-                        :engTxt="articles[2].eng"></LangDiv>
+                    <LangDiv divClassString="projectDesc" :frTxt="articles[2].fr" :engTxt="articles[2].eng"></LangDiv>
                     <div class="projectTechnos">
                         <img src="../assets/imgs/Technologies/laravel.webp" height="50px">
                         <img src="../assets/imgs/Technologies/php.webp" height="50px">
@@ -120,11 +110,10 @@ export default {
                 <div class="projectBlockBody">
                     <div class="row">
                         <div class="projectName">Ciné Saxel - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project"></LangDiv>
+                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project">
+                        </LangDiv>
                     </div>
-                    <LangDiv divClassString="projectDesc"
-                        :frTxt="articles[3].fr"
-                        :engTxt="articles[3].eng"></LangDiv>
+                    <LangDiv divClassString="projectDesc" :frTxt="articles[3].fr" :engTxt="articles[3].eng"></LangDiv>
                     <div class="projectTechnos">
                         <img src="../assets/imgs/Technologies/php.webp" height="50px">
                         <img src="../assets/imgs/Technologies/postgres.webp" height="50px">
@@ -142,7 +131,8 @@ main {
     overflow: auto;
 }
 
-html, body {
+html,
+body {
     background-color: black;
     overscroll-behavior: auto;
 }
@@ -162,9 +152,10 @@ html, body {
     height: 100%;
 }
 
-.field{
+.field {
     position: fixed;
 }
+
 .row {
     display: flex;
     flex-direction: row;

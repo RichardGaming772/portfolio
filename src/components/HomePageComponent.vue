@@ -1,7 +1,4 @@
 <script>
-import LangSelector from './LangSelector.vue';
-import VueCookies from 'vue-cookies'
-import LangDiv from './LangDiv.vue';
 export default {
     data() {
         return {
@@ -73,7 +70,7 @@ export default {
             //     downTurn = roundToTwo((speed * Math.floor(nameCard.offsetLeft / speed) + xCardEnd));
             // }
             // else {
-                downTurn = roundToTwo((speed * Math.floor(nameCard.offsetLeft / speed) + xCardEnd) + speed);
+            downTurn = roundToTwo((speed * Math.floor(nameCard.offsetLeft / speed) + xCardEnd) + speed);
             // }
             load = false;
             leftTurn = roundToTwo((speed * Math.floor(nameCard.offsetTop / speed) + yCardEnd) + speed);
@@ -376,8 +373,7 @@ export default {
         function sleep(ms) {
             return new Promise(resolve => setTimeout(resolve, ms));
         }
-    },
-    components: { LangDiv }
+    }
 }
 </script>
 
@@ -395,10 +391,9 @@ export default {
         <h2 id="nameCard">Killian K/vella</h2>
     </main>
     <nav id="homeNav">
-        <LangDiv @click="pageNav('about')" divClassString="navItem" frTxt="A propos" engTxt="About" />
-        <LangDiv @click="pageNav('projects')" divClassString="navItem" frTxt="Projets" engTxt="Projects" />
-        <!-- <LangDiv @click="pageNav('skills')" divClassString="navItem" frTxt="Compétences" engTxt="Skills" /> -->
-        <div @click="pageNav('contact')" class="navItem">Contact</div>
+        <div @click="pageNav('about')" class="navItem">{{ $t("nav.about") }}</div>
+        <div @click="pageNav('projects')" class="navItem">{{ $t("nav.projects") }}</div>
+        <div @click="pageNav('contact')" class="navItem">{{ $t("nav.contact") }}</div>
     </nav>
 </template>
 

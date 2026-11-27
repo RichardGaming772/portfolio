@@ -1,5 +1,4 @@
 <script>
-import LangDiv from './LangDiv.vue';
 export default {
     methods: {
         pageNav(route) {
@@ -18,21 +17,17 @@ export default {
                 return "navItem";
             }
         }
-    },
-    components: { LangDiv }
+    }
 }
 </script>
 
 <template>
     <div class="navBox">
         <nav>
-            <LangDiv @click="pageNav('/')" divClassString="navItem" frTxt="Accueil" engTxt="Home" />
-            <LangDiv @click="pageNav('about')" v-bind:class="navString('about')" frTxt="A propos" engTxt="About" />
-            <LangDiv @click="pageNav('projects')" v-bind:class="navString('projects')" frTxt="Projets"
-                engTxt="Projects" />
-            <!-- <LangDiv @click="pageNav('skills')" v-bind:class="navString('skills')" frTxt="Compétences"
-                engTxt="Skills" /> -->
-            <div @click="pageNav('contact')" v-bind:class="navString('contact')" class="navItem">Contact</div>
+            <div @click="pageNav('/')" class="navItem">{{ $t("nav.home") }}</div>
+            <div @click="pageNav('about')" v-bind:class="navString('about')">{{ $t("nav.about") }}</div>
+            <div @click="pageNav('projects')" v-bind:class="navString('projects')">{{ $t("nav.projects") }}</div>
+            <div @click="pageNav('contact')" v-bind:class="navString('contact')">{{ $t("nav.projects") }}</div>
         </nav>
     </div>
 </template>

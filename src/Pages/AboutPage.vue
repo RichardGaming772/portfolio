@@ -1,11 +1,10 @@
 <script>
-import LangDiv from '@/components/LangDiv.vue';
 import TopNav from '@/components/TopNav.vue';
 import LangSelector from '@/components/LangSelector.vue';
 import pageData from '../assets/data/text.json';
 
 export default {
-    components: { LangSelector, LangDiv, TopNav },
+    components: { LangSelector, TopNav },
     mounted() {
         let fontawesome = document.createElement('script')
         fontawesome.setAttribute('src', 'https://kit.fontawesome.com/4e62a5bed3.js')
@@ -26,14 +25,10 @@ export default {
         <TopNav />
         <div class="pageBody">
             <header>
-                <LangDiv divClassString="h1" frTxt="Qui suis-je ?" engTxt="Who am I ?"></LangDiv>
+                <div class="h1">{{ $t("about.title") }}</div>
             </header>
-            <LangDiv divClassString="pageArticle"
-                :frTxt="articles[4].fr"
-                :engTxt="articles[4].eng"></LangDiv>
-                <LangDiv divClassString="pageArticle"
-                    :frTxt="articles[5].fr"
-                    :engTxt="articles[5].eng"></LangDiv>
+            <div class="pageArticle">{{ $t("about.details") }}</div>
+            <div class="pageArticle">{{ $t("about.interests") }}</div>
         </div>
     </main>
 </template>
@@ -45,13 +40,16 @@ main {
     overflow: auto;
 }
 
-html, body {
+html,
+body {
     background-color: black;
     overscroll-behavior: auto;
 }
-.field{
+
+.field {
     position: fixed;
 }
+
 body {
     background-color: black;
 }
