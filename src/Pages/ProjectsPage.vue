@@ -30,22 +30,12 @@ function getTechIcon(tech) {
             <header>
                 <h1>{{ $t("nav.projects") }}</h1>
             </header>
-            <div v-for="[key, project] in Object.entries(projects)" class="projectBlock">
-                <div class="imageBox">
-                    <div :class="`projectImages ${project.imageType === 'tall' ? 'tallImages' : 'longImages'}`">
-                        <!-- TODO: Use CSS nth instead of first/second image classes, if relevant -->
-                        <img v-for="imageNumber in project.images.length" :src="project.images[imageNumber - 1]"
-                            :class="`projImg ${imageNumber - 1 === 0 ? 'firstImage' : 'secondImage'}`">
-                    </div>
-                </div>
-                <div class="projectBlockBody">
-                    <div class="row">
-                        <div class="projectName">{{ project.title }} - </div>
-                        <div class="projDetails">{{ $t("projects.type." + project.type) }}</div>
-                    </div>
-                    <div class="projectDesc">{{ $t("projects." + key) }}</div>
-                    <div class="projectTechnos">
-                        <img v-for="tech in project.tech" :src="getTechIcon(tech)" height="50px">
+            <div class="projectList">
+                <div v-for="[key, project] in Object.entries(projects)" class="projectBlock">
+                    <div class="projectName">{{ project.title }}</div>
+                    <img :src="project.images[0]" />
+                    <div class="tagList">
+                        <div v-for="tag in project.tags" class="tag">{{ tag }}</div>
                     </div>
                 </div>
             </div>
@@ -92,21 +82,52 @@ body {
     gap: 5px;
 }
 
-.projectTechnos {
-    padding-top: 20px;
-    border-top: solid 1px rgba(255, 255, 255, 0.5);
+.tag {
+    background-color: rgb(85, 85, 85, 0.5);
+    color: white;
+    padding: 2px 8px 2px 8px;
+    border-radius: 8px;
+}
+
+.tagList {
     display: flex;
-    flex-direction: row;
+    gap: 5px;
     flex-wrap: wrap;
-    justify-content: space-between;
+}
+
+.projectList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    max-width: 60%;
+    margin: 0 auto;
 }
 
 .projectBlock {
-    display: grid;
-    grid-template-columns: 40% 1fr;
-    width: 30%;
-    margin-bottom: 20px;
-    padding-bottom: 2%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    width: 250px;
+    height: 200px;
+    background-color: rgba(85, 85, 85, 0.125);
+    border-radius: 8px;
+    scale: 1;
+    transition: scale ease 0.5s;
+}
+
+.projectBlock:hover {
+    cursor: pointer;
+    scale: 1.12;
+}
+
+.projectBlock img {
+    border-radius: 5px;
+    width: 100%;
+    flex: 1;
+    overflow: hidden;
+    object-fit: cover;
 }
 
 
@@ -168,27 +189,5 @@ body {
 
 .projDetails {
     font-size: small;
-}
-
-@media screen and (max-width: 650px) {
-    .projectBlock {
-        width: 90%;
-    }
-
-    .projImg:hover {
-        transform: scale(2) translateX(20px);
-        z-index: 10;
-    }
-
-    .longImages .projImg:hover {
-        transform: scale(2.5) translateX(35%);
-        z-index: 10;
-    }
-}
-
-@media screen and (max-width: 1150px) and (min-width: 650px) {
-    .projectBlock {
-        width: 50%;
-    }
 }
 </style>
