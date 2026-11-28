@@ -1,51 +1,7 @@
 <script setup>
 import TopNav from '@/components/TopNav.vue';
 import LangSelector from '@/components/LangSelector.vue';
-
-const projects = [{
-    title: "Wewind",
-    translationKey: "wewind",
-    tech: ["nest", "sqlite"],
-    type: "personal",
-    images: [],
-    imageType: "",
-}, {
-    title: "BudgeIt",
-    translationKey: "budgeit",
-    tech: ["nuxt", "nest", "postgres"],
-    type: "personal",
-    images: [],
-    imageType: "",
-}, {
-    title: "A Puzzle A Day",
-    translationKey: "puzzle",
-    tech: ["node", "sqlite"],
-    type: "personal",
-    images: ["src/assets/imgs/Projects/Puzzle/MainPage.webp", "src/assets/imgs/Projects/Puzzle/VisPage.webp"],
-    imageType: "long",
-}, {
-    title: "Grimouc Manager",
-    translationKey: "grimouc",
-    tech: ["node", "flutter", "postgres"],
-    type: "personal",
-    images: ["src/assets/imgs/Projects/GrimoucManager/PlayerPage.webp", "src/assets/imgs/Projects/GrimoucManager/SideBar.webp"],
-    imageType: "tall",
-}, {
-    title: "ClubMed",
-    translationKey: "clubmed",
-    tech: ["laravel", "php", "postgres"],
-    type: "uni",
-    images: ["src/assets/imgs/Projects/ClubMed/RoomPage.webp", "src/assets/imgs/Projects/ClubMed/SearchPage.webp"],
-    imageType: "long",
-}, {
-    title: "Ciné Saxel",
-    translationKey: "cine",
-    tech: ["php", "postgres"],
-    type: "personal",
-    images: ["src/assets/imgs/Projects/CineSaxel/SearchPage.webp", "src/assets/imgs/Projects/CineSaxel/IMDBInfoPage.webp"],
-    imageType: "long",
-}
-]
+import projects from "../assets/data/projects.json";
 
 const techIcons = {
     nuxt: "nuxtjs.svg",
@@ -61,7 +17,7 @@ const techIcons = {
 function getTechIcon(tech) {
     const icon = techIcons[tech];
     if (!icon) return;
-    return `src/assets/imgs/Technologies/${techIcons[tech]}`;
+    return `/src/assets/imgs/Technologies/${techIcons[tech]}`;
 }
 </script>
 
@@ -74,7 +30,7 @@ function getTechIcon(tech) {
             <header>
                 <h1>{{ $t("nav.projects") }}</h1>
             </header>
-            <div v-for="project in projects" class="projectBlock">
+            <div v-for="[key, project] in Object.entries(projects)" class="projectBlock">
                 <div class="imageBox">
                     <div :class="`projectImages ${project.imageType === 'tall' ? 'tallImages' : 'longImages'}`">
                         <!-- TODO: Use CSS nth instead of first/second image classes, if relevant -->
@@ -87,7 +43,7 @@ function getTechIcon(tech) {
                         <div class="projectName">{{ project.title }} - </div>
                         <div class="projDetails">{{ $t("projects.type." + project.type) }}</div>
                     </div>
-                    <div class="projectDesc">{{ $t("projects." + project.translationKey) }}</div>
+                    <div class="projectDesc">{{ $t("projects." + key) }}</div>
                     <div class="projectTechnos">
                         <img v-for="tech in project.tech" :src="getTechIcon(tech)" height="50px">
                     </div>

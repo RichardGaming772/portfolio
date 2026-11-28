@@ -2,6 +2,7 @@ import "./assets/style.css";
 import HomePage from "./Pages/HomePage.vue";
 import AboutPage from "./Pages/AboutPage.vue";
 import ProjectsPage from "./Pages/ProjectsPage.vue";
+import ProjectPage from "./Pages/ProjectPage.vue";
 import ContactPage from "./Pages/ContactPage.vue";
 
 import { createApp } from "vue";
@@ -25,6 +26,11 @@ const routes = [
     path: "/projects",
     name: "Projects",
     component: ProjectsPage,
+  },
+  {
+    path: "/project/:key",
+    name: "Project",
+    component: ProjectPage,
   },
   {
     path: "/contact",

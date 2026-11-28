@@ -1,0 +1,77 @@
+{
+    "wewind": {
+        "title": "Wewind",
+        "tech": [
+            "nest",
+            "sqlite"
+        ],
+        "type": "personal",
+        "images": [],
+        "imageType": ""
+    },
+    "budgeit": {
+        "title": "BudgeIt",
+        "tech": [
+            "nuxt",
+            "nest",
+            "postgres"
+        ],
+        "type": "personal",
+        "images": [],
+        "imageType": ""
+    },
+    "puzzle": {
+        "title": "A Puzzle A Day",
+        "tech": [
+            "node",
+            "sqlite"
+        ],
+        "type": "personal",
+        "images": [
+            "/src/assets/imgs/Projects/Puzzle/MainPage.webp",
+            "/src/assets/imgs/Projects/Puzzle/VisPage.webp"
+        ],
+        "imageType": "long"
+    },
+    "grimouc": {
+        "title": "Grimouc Manager",
+        "tech": [
+            "node",
+            "flutter",
+            "postgres"
+        ],
+        "type": "personal",
+        "images": [
+            "/src/assets/imgs/Projects/GrimoucManager/PlayerPage.webp",
+            "/src/assets/imgs/Projects/GrimoucManager/SideBar.webp"
+        ],
+        "imageType": "tall"
+    },
+    "clubmed": {
+        "title": "ClubMed",
+        "tech": [
+            "laravel",
+            "php",
+            "postgres"
+        ],
+        "type": "uni",
+        "images": [
+            "/src/assets/imgs/Projects/ClubMed/RoomPage.webp",
+            "/src/assets/imgs/Projects/ClubMed/SearchPage.webp"
+        ],
+        "imageType": "long"
+    },
+    "cine": {
+        "title": "Ciné Saxel",
+        "tech": [
+            "php",
+            "postgres"
+        ],
+        "type": "personal",
+        "images": [
+            "/src/assets/imgs/Projects/CineSaxel/SearchPage.webp",
+            "/src/assets/imgs/Projects/CineSaxel/IMDBInfoPage.webp"
+        ],
+        "imageType": "long"
+    }
+}

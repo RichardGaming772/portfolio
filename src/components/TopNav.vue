@@ -25,9 +25,9 @@ export default {
     <div class="navBox">
         <nav>
             <div @click="pageNav('/')" class="navItem">{{ $t("nav.home") }}</div>
-            <div @click="pageNav('about')" v-bind:class="navString('about')">{{ $t("nav.about") }}</div>
-            <div @click="pageNav('projects')" v-bind:class="navString('projects')">{{ $t("nav.projects") }}</div>
-            <div @click="pageNav('contact')" v-bind:class="navString('contact')">{{ $t("nav.contact") }}</div>
+            <div @click="pageNav('/about')" v-bind:class="navString('about')">{{ $t("nav.about") }}</div>
+            <div @click="pageNav('/projects')" v-bind:class="navString('projects')">{{ $t("nav.projects") }}</div>
+            <div @click="pageNav('/contact')" v-bind:class="navString('contact')">{{ $t("nav.contact") }}</div>
         </nav>
     </div>
 </template>
