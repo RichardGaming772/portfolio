@@ -1,20 +1,9 @@
 <script>
 import TopNav from '@/components/TopNav.vue';
 import LangSelector from '@/components/LangSelector.vue';
-import pageData from '../assets/data/text.json';
 
 export default {
     components: { LangSelector, TopNav },
-    mounted() {
-        let fontawesome = document.createElement('script')
-        fontawesome.setAttribute('src', 'https://kit.fontawesome.com/4e62a5bed3.js')
-        document.head.appendChild(fontawesome)
-    },
-    data() {
-        return {
-            articles: pageData,
-        };
-    },
 }
 </script>
 

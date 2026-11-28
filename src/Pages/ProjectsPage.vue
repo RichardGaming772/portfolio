@@ -1,10 +1,68 @@
 <script setup>
-import LangDiv from '@/components/LangDiv.vue';
 import TopNav from '@/components/TopNav.vue';
 import LangSelector from '@/components/LangSelector.vue';
-import pageData from '../assets/data/text.json'
-const articles = pageData;
 
+const projects = [{
+    title: "Wewind",
+    translationKey: "wewind",
+    tech: ["nest", "sqlite"],
+    type: "personal",
+    images: [],
+    imageType: "",
+}, {
+    title: "BudgeIt",
+    translationKey: "budgeit",
+    tech: ["nuxt", "nest", "postgres"],
+    type: "personal",
+    images: [],
+    imageType: "",
+}, {
+    title: "A Puzzle A Day",
+    translationKey: "puzzle",
+    tech: ["node", "sqlite"],
+    type: "personal",
+    images: ["src/assets/imgs/Projects/Puzzle/MainPage.webp", "src/assets/imgs/Projects/Puzzle/VisPage.webp"],
+    imageType: "long",
+}, {
+    title: "Grimouc Manager",
+    translationKey: "grimouc",
+    tech: ["node", "flutter", "postgres"],
+    type: "personal",
+    images: ["src/assets/imgs/Projects/GrimoucManager/PlayerPage.webp", "src/assets/imgs/Projects/GrimoucManager/SideBar.webp"],
+    imageType: "tall",
+}, {
+    title: "ClubMed",
+    translationKey: "clubmed",
+    tech: ["laravel", "php", "postgres"],
+    type: "uni",
+    images: ["src/assets/imgs/Projects/ClubMed/RoomPage.webp", "src/assets/imgs/Projects/ClubMed/SearchPage.webp"],
+    imageType: "long",
+}, {
+    title: "Ciné Saxel",
+    translationKey: "cine",
+    tech: ["php", "postgres"],
+    type: "personal",
+    images: ["src/assets/imgs/Projects/CineSaxel/SearchPage.webp", "src/assets/imgs/Projects/CineSaxel/IMDBInfoPage.webp"],
+    imageType: "long",
+}
+]
+
+const techIcons = {
+    nuxt: "nuxtjs.svg",
+    flutter: "flutter.webp",
+    nest: "nestjs.svg",
+    postgres: "postgres.webp",
+    sqlite: "sqlite.webp",
+    laravel: "laravel.webp",
+    php: "php.webp",
+    node: "node.webp"
+}
+
+function getTechIcon(tech) {
+    const icon = techIcons[tech];
+    if (!icon) return;
+    return `src/assets/imgs/Technologies/${techIcons[tech]}`;
+}
 </script>
 
 <template>
@@ -14,109 +72,24 @@ const articles = pageData;
         <TopNav />
         <div class="pageBody">
             <header>
-                <LangDiv divClassString="h1" frTxt="Projets" engTxt="Projects"></LangDiv>
+                <h1>{{ $t("nav.projects") }}</h1>
             </header>
-            {{ $t("title") }}
-            <div class="projectBlock">
+            <div v-for="project in projects" class="projectBlock">
                 <div class="imageBox">
-                    <div class="projectImages longImages">
-                        <img src="../assets/imgs/Projects/Puzzle/MainPage.webp" class="firstImage projImg">
-                        <img src="../assets/imgs/Projects/Puzzle/VisPage.webp" class="secondImage projImg">
+                    <div :class="`projectImages ${project.imageType === 'tall' ? 'tallImages' : 'longImages'}`">
+                        <!-- TODO: Use CSS nth instead of first/second image classes, if relevant -->
+                        <img v-for="imageNumber in project.images.length" :src="project.images[imageNumber - 1]"
+                            :class="`projImg ${imageNumber - 1 === 0 ? 'firstImage' : 'secondImage'}`">
                     </div>
                 </div>
                 <div class="projectBlockBody">
                     <div class="row">
-                        <div class="projectName">BudgeIt - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project">
-                        </LangDiv>
+                        <div class="projectName">{{ project.title }} - </div>
+                        <div class="projDetails">{{ $t("projects.type." + project.type) }}</div>
                     </div>
-                    <LangDiv divClassString="projectDesc" :frTxt="articles[0].fr" :engTxt="articles[0].eng"></LangDiv>
+                    <div class="projectDesc">{{ $t("projects." + project.translationKey) }}</div>
                     <div class="projectTechnos">
-                        <img src="../assets/imgs/Technologies/nuxtjs.svg" height="50px">
-                        <img src="../assets/imgs/Technologies/nestjs.svg" height="50px">
-                        <img src="../assets/imgs/Technologies/postgres.webp" height="50px">
-                    </div>
-                </div>
-            </div>
-            <div class="projectBlock">
-                <div class="imageBox">
-                    <div class="projectImages longImages">
-                        <img src="../assets/imgs/Projects/Puzzle/MainPage.webp" class="firstImage projImg">
-                        <img src="../assets/imgs/Projects/Puzzle/VisPage.webp" class="secondImage projImg">
-                    </div>
-                </div>
-                <div class="projectBlockBody">
-                    <div class="row">
-                        <div class="projectName">A Puzzle A Day - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project">
-                        </LangDiv>
-                    </div>
-                    <LangDiv divClassString="projectDesc" :frTxt="articles[0].fr" :engTxt="articles[0].eng"></LangDiv>
-                    <div class="projectTechnos">
-                        <img src="../assets/imgs/Technologies/node.webp" height="50px">
-                        <img src="../assets/imgs/Technologies/sqlite.webp" height="50px">
-                    </div>
-                </div>
-            </div>
-            <div class="projectBlock">
-                <div class="imageBox">
-                    <div class="projectImages tallImages">
-                        <img src="../assets/imgs/Projects/GrimoucManager/PlayerPage.webp" class="firstImage projImg">
-                        <img src="../assets/imgs/Projects/GrimoucManager/SideBar.webp" class="secondImage projImg">
-                    </div>
-                </div>
-                <div class="projectBlockBody">
-                    <div class="row">
-                        <div class="projectName">Grimouc Manager - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project">
-                        </LangDiv>
-                    </div>
-                    <LangDiv divClassString="projectDesc" :frTxt="articles[1].fr" :engTxt="articles[1].eng"></LangDiv>
-                    <div class="projectTechnos">
-                        <img src="../assets/imgs/Technologies/node.webp" height="50px">
-                        <img src="../assets/imgs/Technologies/flutter.webp" height="50px">
-                        <img src="../assets/imgs/Technologies/postgres.webp" height="50px">
-                    </div>
-                </div>
-            </div>
-            <div class="projectBlock">
-                <div class="imageBox">
-                    <div class="projectImages longImages">
-                        <img src="../assets/imgs/Projects/ClubMed/RoomPage.webp" class="firstImage projImg">
-                        <img src="../assets/imgs/Projects/ClubMed/SearchPage.webp" class="secondImage projImg">
-                    </div>
-                </div>
-                <div class="projectBlockBody">
-                    <div class="row">
-                        <div class="projectName">ClubMed - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Universitaire" engTxt="University Project">
-                        </LangDiv>
-                    </div>
-                    <LangDiv divClassString="projectDesc" :frTxt="articles[2].fr" :engTxt="articles[2].eng"></LangDiv>
-                    <div class="projectTechnos">
-                        <img src="../assets/imgs/Technologies/laravel.webp" height="50px">
-                        <img src="../assets/imgs/Technologies/php.webp" height="50px">
-                        <img src="../assets/imgs/Technologies/postgres.webp" height="50px">
-                    </div>
-                </div>
-            </div>
-            <div class="projectBlock">
-                <div class="imageBox">
-                    <div class="projectImages longImages">
-                        <img src="../assets/imgs/Projects/CineSaxel/SearchPage.webp" class="firstImage projImg">
-                        <img src="../assets/imgs/Projects/CineSaxel/IMDBInfoPage.webp" class="secondImage projImg">
-                    </div>
-                </div>
-                <div class="projectBlockBody">
-                    <div class="row">
-                        <div class="projectName">Ciné Saxel - </div>
-                        <LangDiv divClassString="projDetails" frTxt="Projet Personnel" engTxt="Personal Project">
-                        </LangDiv>
-                    </div>
-                    <LangDiv divClassString="projectDesc" :frTxt="articles[3].fr" :engTxt="articles[3].eng"></LangDiv>
-                    <div class="projectTechnos">
-                        <img src="../assets/imgs/Technologies/php.webp" height="50px">
-                        <img src="../assets/imgs/Technologies/postgres.webp" height="50px">
+                        <img v-for="tech in project.tech" :src="getTechIcon(tech)" height="50px">
                     </div>
                 </div>
             </div>

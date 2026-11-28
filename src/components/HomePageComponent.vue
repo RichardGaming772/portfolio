@@ -1,19 +1,11 @@
 <script>
 export default {
-    data() {
-        return {
-            lang: $cookies.get('lang')
-        };
-    },
     methods: {
         pageNav(route) {
             location.replace(route);
         }
     },
     mounted() {
-        this.emitter.on("lang-switch", () => {
-            this.lang = $cookies.get('lang');
-        });
         document.querySelector("body").style.overscrollBehavior = "none";
         var dot = document.querySelector("#player");
         const timeout = 100;
@@ -383,8 +375,7 @@ export default {
     </div>
     <div id="toolTip">
         <div></div>
-        <p v-if="lang == 'fr'">OU</p>
-        <p v-else-if="lang == 'eng'">OR</p>
+        <p>{{ $t("or") }}</p>
         <img src="https://cdn-icons-png.flaticon.com/512/4603/4603506.png" width="50px">
     </div>
     <main>
