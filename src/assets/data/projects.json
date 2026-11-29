@@ -8,6 +8,7 @@
         "type": "personal",
         "images": [],
         "imageType": "",
+        "icon": "/src/assets/imgs/Projects/Wewind/icon.svg",
         "tags": [
             "NestJS",
             "SQLite",
@@ -82,7 +83,7 @@
         ]
     },
     "clubmed": {
-        "title": "ClubMed",
+        "title": "Club Med",
         "tech": [
             "laravel",
             "php",
@@ -94,11 +95,13 @@
             "/src/assets/imgs/Projects/ClubMed/SearchPage.webp"
         ],
         "imageType": "long",
+        "icon": "/src/assets/imgs/Projects/ClubMed/icon.svg",
         "tags": [
             "Laravel",
             "PostgreSQL",
             "PHP",
             "JavaScript",
+            "RGPD",
             "Group"
         ]
     },
@@ -113,7 +116,7 @@
             "/src/assets/imgs/Projects/CineSaxel/SearchPage.webp",
             "/src/assets/imgs/Projects/CineSaxel/IMDBInfoPage.webp"
         ],
-        "icon": "/src/assets/imgs/Projects/CineSaxel/icon.png",
+        "icon": "/src/assets/imgs/Projects/CineSaxel/icon.webp",
         "imageType": "long",
         "tags": [
             "PostgreSQL",

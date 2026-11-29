@@ -31,7 +31,7 @@ function getTechIcon(tech) {
                 <h1>{{ $t("nav.projects") }}</h1>
             </header>
             <div class="projectList">
-                <div v-for="[key, project] in Object.entries(projects)" class="projectBlock">
+                <a v-for="[key, project] in Object.entries(projects)" class="projectBlock" :href="`/project/${key}`">
                     <div class="projectName">{{ project.title }}</div>
                     <div v-if="project.icon" class="iconBox">
                         <img :src="project.icon" />
@@ -40,7 +40,7 @@ function getTechIcon(tech) {
                     <div class="tagList">
                         <div v-for="tag in project.tags" class="tag">{{ tag }}</div>
                     </div>
-                </div>
+                </a>
             </div>
         </div>
     </main>
@@ -57,25 +57,6 @@ html,
 body {
     background-color: black;
     overscroll-behavior: auto;
-}
-
-.projectDesc {
-    text-align: justify;
-    font-size: small;
-    padding-bottom: 10px;
-    padding-top: 10px;
-}
-
-.projectImages {
-    width: 100%;
-    position: relative;
-    vertical-align: middle;
-    display: flex;
-    height: 100%;
-}
-
-.field {
-    position: fixed;
 }
 
 .row {
@@ -125,6 +106,8 @@ body {
     border-radius: 8px;
     scale: 1;
     transition: scale ease 0.5s;
+    text-decoration: none;
+    color: unset;
 }
 
 .projectBlock:hover {
