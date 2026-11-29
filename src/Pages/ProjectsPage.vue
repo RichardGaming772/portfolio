@@ -71,6 +71,7 @@ body {
     color: white;
     padding: 2px 8px 2px 8px;
     border-radius: 8px;
+    white-space: nowrap;
 }
 
 .tagList {
@@ -91,7 +92,7 @@ body {
     gap: 20px;
     align-items: center;
     justify-content: center;
-    max-width: 60%;
+    max-width: 80rem;
     margin: 0 auto;
 }
 
@@ -112,7 +113,7 @@ body {
 
 .projectBlock:hover {
     cursor: pointer;
-    scale: 1.12;
+    scale: 1.115;
 }
 
 .projectBlock img {

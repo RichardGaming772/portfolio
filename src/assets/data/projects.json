@@ -14,7 +14,6 @@
             "SQLite",
             "Websockets",
             "HTML/CSS",
-            "JavaScript",
             "TypeScript",
             "Solo"
         ]
@@ -51,6 +50,8 @@
             "/src/assets/imgs/Projects/Puzzle/VisPage.webp"
         ],
         "imageType": "long",
+        "icon": 
+            "/src/assets/imgs/Projects/Puzzle/icon.svg",
         "tags": [
             "Express.js",
             "SQLite",

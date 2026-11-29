@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch1">
+      <stop
+         style="stop-color:#000000;stop-opacity:0.09451222;"
+         offset="0"
+         id="stop1" />
+    </linearGradient>
+  </defs>
+  <g
+     id="layer1">
+    <rect
+       style="fill:#bf853e;fill-opacity:1;stroke-width:19.617;stroke-linejoin:round;stroke-dasharray:none"
+       id="rect1"
+       width="500"
+       height="500"
+       x="6"
+       y="6"
+       ry="31.449211" />
+    <path
+       style="display:inline;fill:#92642c;fill-opacity:1;stroke-width:17.6553;stroke-linejoin:round;stroke-dasharray:none"
+       id="rect1-6"
+       width="450"
+       height="450"
+       x="31"
+       y="31"
+       ry="0"
+       d="M 31,31 H 481 V 481 H 31 Z" />
+    <path
+       style="display:inline;opacity:0.232;fill:none;fill-opacity:1;stroke:#000000;stroke-width:17.6549;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:0.377215"
+       id="rect1-6-1"
+       width="450"
+       height="450"
+       x="31"
+       y="31"
+       ry="0"
+       d="M 31,31 H 481 V 481 H 31 Z m 450,0 H 931 V 481 H 481 Z m 450,0 h 450 V 481 H 931 Z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 V 481 H 2731 Z M 31,481 H 481 V 931 H 31 Z m 450,0 H 931 V 931 H 481 Z m 450,0 h 450 V 931 H 931 Z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 V 931 H 2731 Z M 31,931 h 450 v 450 H 31 Z m 450,0 h 450 v 450 H 481 Z m 450,0 h 450 v 450 H 931 Z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 H 2731 Z M 31,1381 h 450 v 450 H 31 Z m 450,0 h 450 v 450 H 481 Z m 450,0 h 450 v 450 H 931 Z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 H 2731 Z M 31,1831 h 450 v 450 H 31 Z m 450,0 h 450 v 450 H 481 Z m 450,0 h 450 v 450 H 931 Z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 H 2731 Z M 31,2281 h 450 v 450 H 31 Z m 450,0 h 450 v 450 H 481 Z m 450,0 h 450 v 450 H 931 Z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 H 2731 Z M 31,2731 h 450 v 450 H 31 Z m 450,0 h 450 v 450 H 481 Z m 450,0 h 450 v 450 H 931 Z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z m 450,0 h 450 v 450 h -450 z"
+       transform="matrix(0.14206087,0,0,0.1420536,27.850243,27.861918)" />
+    <path
+       style="fill:#bf853e;fill-opacity:1;stroke-width:3.91753;stroke-linejoin:round;stroke-dasharray:none"
+       id="rect1-3"
+       width="77.34375"
+       height="128.90625"
+       x="416.3125"
+       y="30.3125"
+       ry="2.4683506"
+       d="m 421.2492,30.3125 h 67.47035 c 1.36323,0 3.83977,0.03263 4.54632,1.132065 0.41568,0.646827 0.39038,2.441404 0.39038,3.804636 V 146.54807 c 0,5.63459 -0.54042,12.67066 -2.46835,12.67068 h -69.9387 c -1.36323,0 -3.83977,-0.0326 -4.54632,-1.13206 -0.41568,-0.64683 -0.39038,-2.44141 -0.39038,-3.80464 V 35.249201 c 0,-1.363232 0.0326,-3.839775 1.13206,-4.546322 0.64683,-0.415674 2.44141,-0.390379 3.80464,-0.390379 z"
+       transform="matrix(0.98974581,0,0,0.99705372,5.0620462,0.08930906)" />
+    <path
+       style="fill:#bf853e;fill-opacity:1;stroke-width:5.6156;stroke-linejoin:round;stroke-dasharray:none"
+       id="rect1-3-2"
+       width="267.57812"
+       height="76.5625"
+       x="225.76562"
+       y="417.15625"
+       ry="1.4660507"
+       d="m 237.29148,417.15625 h 253.12017 c 0.80968,0 2.28059,0.0194 2.70024,0.67238 0.24688,0.38417 0.23186,1.45004 0.23186,2.25972 v 70.6983 c 0,0.80968 -0.0194,2.28059 -0.67238,2.70024 -0.38417,0.24688 -1.45004,0.23186 -2.25972,0.23186 l -261.71392,0 c -0.80968,0 -2.2806,-0.0194 -2.70024,-0.67238 -0.24689,-0.38417 -0.23187,-1.45004 -0.23187,-2.25972 v -70.6983 c 0,-0.80968 0.0194,-2.28059 0.67238,-2.70024 0.38418,-0.24688 5.2976,-0.23186 10.85348,-0.23186 z"
+       transform="matrix(1.0017761,0,0,1.0009019,-0.87623667,-0.44529576)" />
+  </g>
+</svg>

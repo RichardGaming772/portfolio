@@ -10,9 +10,6 @@ const key = route.params.key;
 
 const project = projects[key];
 
-console.log({ key, project, projects })
-
-
 const techIcons = {
     nuxt: "nuxtjs.svg",
     flutter: "flutter.webp",
