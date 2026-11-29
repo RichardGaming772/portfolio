@@ -14,6 +14,7 @@
             "Websockets",
             "HTML/CSS",
             "JavaScript",
+            "TypeScript",
             "Solo"
         ]
     },
@@ -27,11 +28,12 @@
         "type": "personal",
         "images": [],
         "imageType": "",
+        "icon": "/src/assets/imgs/Projects/BudgeIt/icon.svg",
         "tags": [
             "NestJS",
             "Nuxt",
             "PostgreSQL",
-            "Authentication",
+            "Auth",
             "TypeScript",
             "Solo"
         ]
@@ -69,6 +71,7 @@
             "/src/assets/imgs/Projects/GrimoucManager/SideBar.webp"
         ],
         "imageType": "tall",
+        "icon": "/src/assets/imgs/Projects/GrimoucManager/icon.webp",
         "tags": [
             "Express.js",
             "Flutter",
@@ -110,6 +113,7 @@
             "/src/assets/imgs/Projects/CineSaxel/SearchPage.webp",
             "/src/assets/imgs/Projects/CineSaxel/IMDBInfoPage.webp"
         ],
+        "icon": "/src/assets/imgs/Projects/CineSaxel/icon.png",
         "imageType": "long",
         "tags": [
             "PostgreSQL",

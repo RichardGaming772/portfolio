@@ -33,7 +33,10 @@ function getTechIcon(tech) {
             <div class="projectList">
                 <div v-for="[key, project] in Object.entries(projects)" class="projectBlock">
                     <div class="projectName">{{ project.title }}</div>
-                    <img :src="project.images[0]" />
+                    <div v-if="project.icon" class="iconBox">
+                        <img :src="project.icon" />
+                    </div>
+                    <img v-else :src="project.images[0]" />
                     <div class="tagList">
                         <div v-for="tag in project.tags" class="tag">{{ tag }}</div>
                     </div>
@@ -92,7 +95,13 @@ body {
 .tagList {
     display: flex;
     gap: 5px;
-    flex-wrap: wrap;
+    overflow-x: hidden;
+}
+
+.projectBlock:hover {
+    .tagList {
+        flex-wrap: wrap;
+    }
 }
 
 .projectList {
@@ -100,6 +109,7 @@ body {
     flex-wrap: wrap;
     gap: 20px;
     align-items: center;
+    justify-content: center;
     max-width: 60%;
     margin: 0 auto;
 }
@@ -111,7 +121,7 @@ body {
     padding: 10px;
     width: 250px;
     height: 200px;
-    background-color: rgba(85, 85, 85, 0.125);
+    background-color: rgba(85, 85, 85, 0.205);
     border-radius: 8px;
     scale: 1;
     transition: scale ease 0.5s;
@@ -130,45 +140,18 @@ body {
     object-fit: cover;
 }
 
-
-.projImg {
-    position: absolute;
-    top: 0;
-    width: 60%;
+.iconBox {
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
     border-radius: 5px;
-    transition: all ease 1s;
-    border: white 1px solid;
 }
 
-.longImages .projImg {
-    width: 75%;
-}
-
-.firstImage {
-    left: 0;
-    transform: rotate(-2deg);
-    z-index: 1;
-}
-
-.secondImage {
-    left: 30%;
-    transform: rotate(2deg);
-}
-
-.longImages .secondImage {
-    top: 40%;
-    left: 10%;
-    transform: rotate(2deg);
-}
-
-.projImg:hover {
-    transform: scale(1.5);
-    z-index: 10;
-}
-
-.longImages .projImg:hover {
-    transform: scale(2);
-    z-index: 10;
+.iconBox img {
+    height: 50px;
+    object-fit: scale-down;
 }
 
 .projectBlockBody {
