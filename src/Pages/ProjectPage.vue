@@ -18,7 +18,8 @@ const techIcons = {
     sqlite: "sqlite.webp",
     laravel: "laravel.webp",
     php: "php.webp",
-    node: "node.webp"
+    node: "node.webp",
+    vue: "vue.svg"
 }
 
 function getTechIcon(tech) {

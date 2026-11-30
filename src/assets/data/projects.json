@@ -34,7 +34,26 @@
             "Nuxt",
             "PostgreSQL",
             "Auth",
+            "i18n",
             "TypeScript",
+            "Solo"
+        ]
+    },
+    "portfolio": {
+        "title": "Portfolio",
+        "tech": [
+            "vue"
+        ],
+        "type": "personal",
+        "images": [],
+        "imageType": "long",
+        "icon": 
+            "/src/assets/imgs/Projects/Portfolio/icon.svg",
+        "tags": [
+            "Vue.js",
+            "i18n",
+            "HTML/CSS",
+            "JavaScript",
             "Solo"
         ]
     },
