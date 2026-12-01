@@ -22,17 +22,17 @@ export default {
                 </div>
                 <div class="contactRow">
                     <div>Mail :</div>
-                    <div>contact@killiankvella.com</div>
+                    <a href="mailto:contact@killiankvella.com">contact@killiankvella.com</a>
                 </div>
             </div>
             <div class="iconLinkBox">
-                <a href="https://linkedin.com/in/killian-k-vella-280490227" target="_blank">
+                <a class="large" href="https://linkedin.com/in/killian-k-vella-280490227" target="_blank">
                     <i class="fa-brands fa-linkedin"></i>
                 </a>
-                <a href="https://github.com/RichardGaming772" target="_blank">
+                <a class="large" href="https://github.com/RichardGaming772" target="_blank">
                     <i class="fa-brands fa-github"></i>
                 </a>
-                <a href="https://codeberg.org/RichardGaming772" target="_blank">
+                <a class="large" href="https://codeberg.org/RichardGaming772" target="_blank">
                     <i class="fa-brands fa-codeberg"></i>
                 </a>
             </div>
@@ -111,6 +111,9 @@ body {
 a {
     text-decoration: none;
     color: white;
+}
+
+.large {
     font-size: xx-large;
 }
 </style>
