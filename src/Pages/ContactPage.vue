@@ -22,7 +22,7 @@ export default {
                 </div>
                 <div class="contactRow">
                     <div>Mail :</div>
-                    <div>killian.kvella@gmail.com</div>
+                    <div>contact@killiankvella.com</div>
                 </div>
             </div>
             <div class="iconLinkBox">
