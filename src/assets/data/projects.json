@@ -1,25 +1,7 @@
 {
-    "wewind": {
-        "title": "Wewind",
-        "tech": [
-            "nest",
-            "sqlite"
-        ],
-        "type": "personal",
-        "images": [],
-        "imageType": "",
-        "icon": "/src/assets/imgs/Projects/Wewind/icon.svg",
-        "tags": [
-            "NestJS",
-            "SQLite",
-            "Websockets",
-            "HTML/CSS",
-            "TypeScript",
-            "Solo"
-        ]
-    },
     "budgeit": {
         "title": "BudgeIt",
+        "year": 2026,
         "tech": [
             "nuxt",
             "nest",
@@ -39,11 +21,30 @@
             "Solo"
         ]
     },
+    "wewind": {
+        "title": "Wewind",
+        "year": 2025,
+        "tech": [
+            "nest",
+            "sqlite"
+        ],
+        "type": "personal",
+        "images": [],
+        "imageType": "",
+        "icon": "/src/assets/imgs/Projects/Wewind/icon.svg",
+        "tags": [
+            "NestJS",
+            "SQLite",
+            "WebSockets",
+            "HTML/CSS",
+            "TypeScript",
+            "Solo"
+        ]
+    },
     "portfolio": {
         "title": "Portfolio",
-        "tech": [
-            "vue"
-        ],
+        "year": 2023,
+        "tech": ["vue"],
         "type": "personal",
         "images": [],
         "imageType": "long",
@@ -59,6 +60,7 @@
     },
     "puzzle": {
         "title": "A Puzzle A Day",
+        "year": 2023,
         "tech": [
             "node",
             "sqlite"
@@ -81,6 +83,7 @@
     },
     "grimouc": {
         "title": "Grimouc Manager",
+        "year": 2023,
         "tech": [
             "node",
             "flutter",
@@ -102,8 +105,31 @@
             "Solo"
         ]
     },
+    "cine": {
+        "title": "Ciné Saxel",
+        "year": 2023,
+        "tech": [
+            "php",
+            "postgres"
+        ],
+        "type": "personal",
+        "images": [
+            "/src/assets/imgs/Projects/CineSaxel/SearchPage.webp",
+            "/src/assets/imgs/Projects/CineSaxel/IMDBInfoPage.webp"
+        ],
+        "icon": "/src/assets/imgs/Projects/CineSaxel/icon.webp",
+        "imageType": "long",
+        "tags": [
+            "PostgreSQL",
+            "PHP",
+            "HTML/CSS",
+            "JavaScript",
+            "Solo"
+        ]
+    },
     "clubmed": {
         "title": "Club Med",
+        "year": 2022,
         "tech": [
             "laravel",
             "php",
@@ -123,27 +149,6 @@
             "JavaScript",
             "RGPD",
             "Group"
-        ]
-    },
-    "cine": {
-        "title": "Ciné Saxel",
-        "tech": [
-            "php",
-            "postgres"
-        ],
-        "type": "personal",
-        "images": [
-            "/src/assets/imgs/Projects/CineSaxel/SearchPage.webp",
-            "/src/assets/imgs/Projects/CineSaxel/IMDBInfoPage.webp"
-        ],
-        "icon": "/src/assets/imgs/Projects/CineSaxel/icon.webp",
-        "imageType": "long",
-        "tags": [
-            "PostgreSQL",
-            "PHP",
-            "HTML/CSS",
-            "JavaScript",
-            "Solo"
         ]
     }
 }

@@ -15,7 +15,7 @@
         "projects": {
             "type": {
                 "personal": "Projet Personnel",
-                "uni": "Projet Unniversitaire"
+                "uni": "Projet Universitaire"
             },
             "puzzle": "\"A Puzzle A Day\" est un puzzle en bois créé par DragonFjord. Chaque jour, ce puzzle contient plusieurs solutions. Pour pouvoir les comparer avec celles de ma famille et de mes amis, j'ai créé une version digitale en utilisant du JavaScript/HTML/CSS. Chaque utilisateur peut alors remplir sa ou ses solutions. Elles sont ensuite enregistrées dans une base de données SQLite grâce à une API express et peuvent être visualisées par les autres joueurs. J'ai aussi créé une page résumant diverses statistiques.",
             "grimouc": "Je joue souvent à un jeu de rôle avec mes amis, mais ils n'ont pas le temps d'apprendre les règles de Donjons et Dragons. Pour pouvoir quand même jouer ensemble, j'en ai créé une version simplifiée. Aucune application existante ne pouvait héberger confortablement cette version du jeu, donc pour leur faciliter l'expérience, j'ai développé la mienne. Cette application leur permet de contrôler et enregistrer dynamiquement toutes les informations de leur personnage, de l'histoire et du monde du JDR. Pour la rendre utilisable par tout le monde depuis leur téléphone et ordinateur, je l'ai réalisée en Flutter. Utilisant une base de données PostgreSQL interrogée par des requêtes à une API express.",

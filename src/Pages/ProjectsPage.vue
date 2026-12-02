@@ -32,7 +32,10 @@ function getTechIcon(tech) {
             </header>
             <div class="projectList">
                 <a v-for="[key, project] in Object.entries(projects)" class="projectBlock" :href="`/project/${key}`">
-                    <div class="projectName">{{ project.title }}</div>
+                    <div class="row">
+                        <div class="projectName">{{ project.title }}</div>
+                        <div>{{ project.year }}</div>
+                    </div>
                     <div v-if="project.icon" class="iconBox">
                         <img :src="project.icon" />
                     </div>
@@ -47,22 +50,11 @@ function getTechIcon(tech) {
 </template>
 
 <style scoped>
-main {
-    min-height: 100%;
-    justify-content: flex-start;
-    overflow: auto;
-}
-
-html,
-body {
-    background-color: black;
-    overscroll-behavior: auto;
-}
-
 .row {
     display: flex;
     flex-direction: row;
     align-items: center;
+    justify-content: space-between;
     gap: 5px;
 }
 
@@ -138,23 +130,8 @@ body {
     object-fit: scale-down;
 }
 
-.projectBlockBody {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-}
-
-.imageBox {
-    display: flex;
-    align-items: center;
-}
-
 .projectName {
     font-size: large;
     font-weight: bold;
-}
-
-.projDetails {
-    font-size: small;
 }
 </style>

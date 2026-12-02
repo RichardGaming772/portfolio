@@ -49,9 +49,10 @@ function getTechIcon(tech) {
                     </div>
                 </div>
                 <div class="projectBlockBody">
-                    <div class="row">
-                    </div>
                     <div class="projectDesc">{{ $t("projects." + key) }}</div>
+                    <div class="tagList">
+                        <div v-for="tag in project.tags" class="tag">{{ tag }}</div>
+                    </div>
                     <div class="projectTechnos">
                         <img v-for="tech in project.tech" :src="getTechIcon(tech)" height="50px">
                     </div>
@@ -77,8 +78,6 @@ body {
 .projectDesc {
     text-align: justify;
     font-size: small;
-    padding-bottom: 10px;
-    padding-top: 10px;
 }
 
 .subtitle {
@@ -102,6 +101,21 @@ body {
     flex-direction: row;
     align-items: center;
     gap: 5px;
+}
+
+
+.tag {
+    background-color: rgb(85, 85, 85, 0.5);
+    color: white;
+    padding: 2px 8px 2px 8px;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+.tagList {
+    display: flex;
+    gap: 5px;
+    overflow-x: hidden;
 }
 
 .projectTechnos {
@@ -166,6 +180,7 @@ body {
     display: flex;
     flex-direction: column;
     height: 100%;
+    gap: 20px;
 }
 
 .imageBox {
